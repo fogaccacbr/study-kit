@@ -4,7 +4,9 @@ Study Kit is a free, open-source app for studying any subject with quizzes, flas
 
 ## Get started
 
-Download [`index.html`](index.html) and open it in your browser. The file includes the app, fonts, and sound effects. It works offline without installation or an account.
+[Open Study Kit in your browser](https://eduardofogaca.com/study-kit/) to start studying.
+
+For offline use, download [`index.html`](index.html) and open it in your browser. The file includes the app, fonts, and sound effects. No installation or account is required.
 
 - In **My Library**, create categories, questions, decks, and flashcards. Questions can have one or more correct answers.
 - In **My Library → Settings**, set your daily goal, quiz length, exam length and time limit, accuracy target, and question categories for each boss.
